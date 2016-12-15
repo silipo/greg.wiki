@@ -9,7 +9,7 @@ Just POST this JSON to /greg/check
       "rules" : "http://localhost/test-files/rules.json"
 }
 
-where "data" points to a generic csv file with a header line (we are using the '|' (pipe) as separator char for now but we plan to generalize) and "rules" a JSON array of rules expressed in Javascript syntax.
+where "data" points to a generic csv file with a header line (we are using the '|' (pipe) as separator char for now but we plan to generalize) and "rules" is a JSON array of rules expressed in Javascript syntax.
 For instance:
 
 [{
